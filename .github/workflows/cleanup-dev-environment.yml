@@ -42,7 +42,7 @@ jobs:
           ref: ${{ github.event.repository.default_branch }}
 
       - name: Configure AWS Credentials
-        uses: aws-actions/configure-aws-credentials@v6.3.0
+        uses: aws-actions/configure-aws-credentials@v6.3.2
         with:
           aws-region: ap-southeast-2
           role-session-name: javalin-seed-dev-remove
